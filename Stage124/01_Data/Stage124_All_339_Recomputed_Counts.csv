@@ -1,0 +1,340 @@
+Figure,Table,Cohort_size,Row_index,Column_index,Group,Domain,Count
+S1,S1,28,1,1,2D early screening models,Time,4
+S1,S1,28,1,2,2D early screening models,Imaging,5
+S1,S1,28,1,3,2D early screening models,Barrier,0
+S1,S1,28,1,4,2D early screening models,Molecular,4
+S1,S1,28,1,5,2D early screening models,Histology,3
+S1,S1,28,1,6,2D early screening models,Material,0
+S1,S1,28,1,7,2D early screening models,Vascular,1
+S1,S1,28,2,1,3D epidermal models,Time,0
+S1,S1,28,2,2,3D epidermal models,Imaging,5
+S1,S1,28,2,3,3D epidermal models,Barrier,3
+S1,S1,28,2,4,3D epidermal models,Molecular,1
+S1,S1,28,2,5,3D epidermal models,Histology,5
+S1,S1,28,2,6,3D epidermal models,Material,0
+S1,S1,28,2,7,3D epidermal models,Vascular,0
+S1,S1,28,3,1,3D wound models,Time,8
+S1,S1,28,3,2,3D wound models,Imaging,8
+S1,S1,28,3,3,3D wound models,Barrier,1
+S1,S1,28,3,4,3D wound models,Molecular,5
+S1,S1,28,3,5,3D wound models,Histology,7
+S1,S1,28,3,6,3D wound models,Material,2
+S1,S1,28,3,7,3D wound models,Vascular,2
+S1,S1,28,4,1,Bioprinted models,Time,10
+S1,S1,28,4,2,Bioprinted models,Imaging,10
+S1,S1,28,4,3,Bioprinted models,Barrier,1
+S1,S1,28,4,4,Bioprinted models,Molecular,5
+S1,S1,28,4,5,Bioprinted models,Histology,10
+S1,S1,28,4,6,Bioprinted models,Material,9
+S1,S1,28,4,7,Bioprinted models,Vascular,7
+S2,S1,28,1,1,2D early screening models,Endpoint-dominant,0
+S2,S1,28,1,2,2D early screening models,Two-point pre/post,1
+S2,S1,28,1,3,2D early screening models,3+ sampling times,3
+S2,S1,28,1,4,2D early screening models,Non-destructive same-sample serial tracking,1
+S2,S1,28,2,1,3D epidermal models,Endpoint-dominant,5
+S2,S1,28,2,2,3D epidermal models,Two-point pre/post,0
+S2,S1,28,2,3,3D epidermal models,3+ sampling times,0
+S2,S1,28,2,4,3D epidermal models,Non-destructive same-sample serial tracking,0
+S2,S1,28,3,1,3D wound models,Endpoint-dominant,0
+S2,S1,28,3,2,3D wound models,Two-point pre/post,0
+S2,S1,28,3,3,3D wound models,3+ sampling times,4
+S2,S1,28,3,4,3D wound models,Non-destructive same-sample serial tracking,4
+S2,S1,28,4,1,Bioprinted models,Endpoint-dominant,0
+S2,S1,28,4,2,Bioprinted models,Two-point pre/post,0
+S2,S1,28,4,3,Bioprinted models,3+ sampling times,10
+S2,S1,28,4,4,Bioprinted models,Non-destructive same-sample serial tracking,0
+S3,S2,20,1,1,Controlled microfluidic perturbation,Flow,3
+S3,S2,20,1,2,Controlled microfluidic perturbation,Oxygen / vessels,2
+S3,S2,20,1,3,Controlled microfluidic perturbation,Barrier,1
+S3,S2,20,1,4,Controlled microfluidic perturbation,Inflammation,0
+S3,S2,20,1,5,Controlled microfluidic perturbation,Microbial state,0
+S3,S2,20,1,6,Controlled microfluidic perturbation,Biochemical sensing,0
+S3,S2,20,1,7,Controlled microfluidic perturbation,Active therapy,0
+S3,S2,20,2,1,Barrier/permeation exposure,Flow,6
+S3,S2,20,2,2,Barrier/permeation exposure,Oxygen / vessels,0
+S3,S2,20,2,3,Barrier/permeation exposure,Barrier,6
+S3,S2,20,2,4,Barrier/permeation exposure,Inflammation,0
+S3,S2,20,2,5,Barrier/permeation exposure,Microbial state,0
+S3,S2,20,2,6,Barrier/permeation exposure,Biochemical sensing,0
+S3,S2,20,2,7,Barrier/permeation exposure,Active therapy,0
+S3,S2,20,3,1,Disease/immune programming,Flow,5
+S3,S2,20,3,2,Disease/immune programming,Oxygen / vessels,0
+S3,S2,20,3,3,Disease/immune programming,Barrier,3
+S3,S2,20,3,4,Disease/immune programming,Inflammation,5
+S3,S2,20,3,5,Disease/immune programming,Microbial state,2
+S3,S2,20,3,6,Disease/immune programming,Biochemical sensing,0
+S3,S2,20,3,7,Disease/immune programming,Active therapy,0
+S3,S2,20,4,1,Wound-state sensing,Flow,0
+S3,S2,20,4,2,Wound-state sensing,Oxygen / vessels,0
+S3,S2,20,4,3,Wound-state sensing,Barrier,0
+S3,S2,20,4,4,Wound-state sensing,Inflammation,1
+S3,S2,20,4,5,Wound-state sensing,Microbial state,1
+S3,S2,20,4,6,Wound-state sensing,Biochemical sensing,3
+S3,S2,20,4,7,Wound-state sensing,Active therapy,0
+S3,S2,20,5,1,Closed-loop therapy,Flow,0
+S3,S2,20,5,2,Closed-loop therapy,Oxygen / vessels,0
+S3,S2,20,5,3,Closed-loop therapy,Barrier,0
+S3,S2,20,5,4,Closed-loop therapy,Inflammation,2
+S3,S2,20,5,5,Closed-loop therapy,Microbial state,1
+S3,S2,20,5,6,Closed-loop therapy,Biochemical sensing,2
+S3,S2,20,5,7,Closed-loop therapy,Active therapy,2
+S4,S2,20,1,1,Controlled microfluidic perturbation,Imaging / morphology,3
+S4,S2,20,1,2,Controlled microfluidic perturbation,Barrier,0
+S4,S2,20,1,3,Controlled microfluidic perturbation,Molecular / immune,1
+S4,S2,20,1,4,Controlled microfluidic perturbation,Biochemical sensing,0
+S4,S2,20,1,5,Controlled microfluidic perturbation,Microbial readout,0
+S4,S2,20,1,6,Controlled microfluidic perturbation,Vascular,2
+S4,S2,20,1,7,Controlled microfluidic perturbation,Drug response,0
+S4,S2,20,2,1,Barrier/permeation exposure,Imaging / morphology,2
+S4,S2,20,2,2,Barrier/permeation exposure,Barrier,4
+S4,S2,20,2,3,Barrier/permeation exposure,Molecular / immune,2
+S4,S2,20,2,4,Barrier/permeation exposure,Biochemical sensing,2
+S4,S2,20,2,5,Barrier/permeation exposure,Microbial readout,0
+S4,S2,20,2,6,Barrier/permeation exposure,Vascular,0
+S4,S2,20,2,7,Barrier/permeation exposure,Drug response,5
+S4,S2,20,3,1,Disease/immune programming,Imaging / morphology,2
+S4,S2,20,3,2,Disease/immune programming,Barrier,2
+S4,S2,20,3,3,Disease/immune programming,Molecular / immune,5
+S4,S2,20,3,4,Disease/immune programming,Biochemical sensing,0
+S4,S2,20,3,5,Disease/immune programming,Microbial readout,1
+S4,S2,20,3,6,Disease/immune programming,Vascular,0
+S4,S2,20,3,7,Disease/immune programming,Drug response,4
+S4,S2,20,4,1,Wound-state sensing,Imaging / morphology,0
+S4,S2,20,4,2,Wound-state sensing,Barrier,0
+S4,S2,20,4,3,Wound-state sensing,Molecular / immune,1
+S4,S2,20,4,4,Wound-state sensing,Biochemical sensing,3
+S4,S2,20,4,5,Wound-state sensing,Microbial readout,1
+S4,S2,20,4,6,Wound-state sensing,Vascular,0
+S4,S2,20,4,7,Wound-state sensing,Drug response,1
+S4,S2,20,5,1,Closed-loop therapy,Imaging / morphology,0
+S4,S2,20,5,2,Closed-loop therapy,Barrier,0
+S4,S2,20,5,3,Closed-loop therapy,Molecular / immune,0
+S4,S2,20,5,4,Closed-loop therapy,Biochemical sensing,2
+S4,S2,20,5,5,Closed-loop therapy,Microbial readout,1
+S4,S2,20,5,6,Closed-loop therapy,Vascular,0
+S4,S2,20,5,7,Closed-loop therapy,Drug response,2
+S5,S2,20,1,1,Limited clinical or large-animal validation,Coded references,20
+S5,S2,20,2,1,No chronic or diabetic wound context,Coded references,16
+S5,S2,20,3,1,No direct wound injury or closure,Coded references,15
+S5,S2,20,4,1,No wound-repair therapeutic testing,Coded references,14
+S5,S2,20,5,1,No infection or biofilm module,Coded references,13
+S5,S2,20,6,1,Limited immune-cell complexity,Coded references,13
+S5,S2,20,7,1,Limited repair-quality endpoints,Coded references,13
+S5,S2,20,8,1,Limited full-thickness cutaneous fidelity,Coded references,7
+S5,S2,20,9,1,Scale-up or device translation barrier,Coded references,5
+S5,S2,20,10,1,Single-analyte or narrow sensor panel,Coded references,1
+S6,S3,37,1,1,pH-responsive,Release,5
+S6,S3,37,1,2,pH-responsive,Microbial,5
+S6,S3,37,1,3,pH-responsive,Immune,5
+S6,S3,37,1,4,pH-responsive,Vascular,4
+S6,S3,37,1,5,pH-responsive,Matrix,5
+S6,S3,37,1,6,pH-responsive,Epithelial,5
+S6,S3,37,1,7,pH-responsive,Closure,5
+S6,S3,37,1,8,pH-responsive,Safety,5
+S6,S3,37,2,1,ROS/redox-responsive,Release,7
+S6,S3,37,2,2,ROS/redox-responsive,Microbial,6
+S6,S3,37,2,3,ROS/redox-responsive,Immune,7
+S6,S3,37,2,4,ROS/redox-responsive,Vascular,6
+S6,S3,37,2,5,ROS/redox-responsive,Matrix,7
+S6,S3,37,2,6,ROS/redox-responsive,Epithelial,5
+S6,S3,37,2,7,ROS/redox-responsive,Closure,7
+S6,S3,37,2,8,ROS/redox-responsive,Safety,6
+S6,S3,37,3,1,Glucose-responsive,Release,1
+S6,S3,37,3,2,Glucose-responsive,Microbial,0
+S6,S3,37,3,3,Glucose-responsive,Immune,1
+S6,S3,37,3,4,Glucose-responsive,Vascular,1
+S6,S3,37,3,5,Glucose-responsive,Matrix,1
+S6,S3,37,3,6,Glucose-responsive,Epithelial,1
+S6,S3,37,3,7,Glucose-responsive,Closure,1
+S6,S3,37,3,8,Glucose-responsive,Safety,1
+S6,S3,37,4,1,Enzyme-responsive,Release,3
+S6,S3,37,4,2,Enzyme-responsive,Microbial,3
+S6,S3,37,4,3,Enzyme-responsive,Immune,2
+S6,S3,37,4,4,Enzyme-responsive,Vascular,1
+S6,S3,37,4,5,Enzyme-responsive,Matrix,3
+S6,S3,37,4,6,Enzyme-responsive,Epithelial,3
+S6,S3,37,4,7,Enzyme-responsive,Closure,2
+S6,S3,37,4,8,Enzyme-responsive,Safety,3
+S6,S3,37,5,1,Thermo/NIR or externally actuated,Release,7
+S6,S3,37,5,2,Thermo/NIR or externally actuated,Microbial,6
+S6,S3,37,5,3,Thermo/NIR or externally actuated,Immune,7
+S6,S3,37,5,4,Thermo/NIR or externally actuated,Vascular,3
+S6,S3,37,5,5,Thermo/NIR or externally actuated,Matrix,6
+S6,S3,37,5,6,Thermo/NIR or externally actuated,Epithelial,5
+S6,S3,37,5,7,Thermo/NIR or externally actuated,Closure,7
+S6,S3,37,5,8,Thermo/NIR or externally actuated,Safety,7
+S6,S3,37,6,1,Immune-programming,Release,11
+S6,S3,37,6,2,Immune-programming,Microbial,9
+S6,S3,37,6,3,Immune-programming,Immune,11
+S6,S3,37,6,4,Immune-programming,Vascular,10
+S6,S3,37,6,5,Immune-programming,Matrix,10
+S6,S3,37,6,6,Immune-programming,Epithelial,8
+S6,S3,37,6,7,Immune-programming,Closure,11
+S6,S3,37,6,8,Immune-programming,Safety,11
+S6,S3,37,7,1,Sustained or staged delivery,Release,15
+S6,S3,37,7,2,Sustained or staged delivery,Microbial,10
+S6,S3,37,7,3,Sustained or staged delivery,Immune,11
+S6,S3,37,7,4,Sustained or staged delivery,Vascular,12
+S6,S3,37,7,5,Sustained or staged delivery,Matrix,15
+S6,S3,37,7,6,Sustained or staged delivery,Epithelial,11
+S6,S3,37,7,7,Sustained or staged delivery,Closure,15
+S6,S3,37,7,8,Sustained or staged delivery,Safety,14
+S7,S3,41,1,1,Mixed-stimulus adaptive hydrogels,Material,7
+S7,S3,41,1,2,Mixed-stimulus adaptive hydrogels,Release,7
+S7,S3,41,1,3,Mixed-stimulus adaptive hydrogels,Microbial,6
+S7,S3,41,1,4,Mixed-stimulus adaptive hydrogels,Redox / metabolic,7
+S7,S3,41,1,5,Mixed-stimulus adaptive hydrogels,Immune,7
+S7,S3,41,1,6,Mixed-stimulus adaptive hydrogels,Vascular,6
+S7,S3,41,1,7,Mixed-stimulus adaptive hydrogels,Histology,7
+S7,S3,41,1,8,Mixed-stimulus adaptive hydrogels,Area / time,7
+S7,S3,41,1,9,Mixed-stimulus adaptive hydrogels,Safety,6
+S7,S3,41,2,1,Enzyme-activated infection/remodeling depots,Material,3
+S7,S3,41,2,2,Enzyme-activated infection/remodeling depots,Release,3
+S7,S3,41,2,3,Enzyme-activated infection/remodeling depots,Microbial,3
+S7,S3,41,2,4,Enzyme-activated infection/remodeling depots,Redox / metabolic,3
+S7,S3,41,2,5,Enzyme-activated infection/remodeling depots,Immune,2
+S7,S3,41,2,6,Enzyme-activated infection/remodeling depots,Vascular,1
+S7,S3,41,2,7,Enzyme-activated infection/remodeling depots,Histology,3
+S7,S3,41,2,8,Enzyme-activated infection/remodeling depots,Area / time,3
+S7,S3,41,2,9,Enzyme-activated infection/remodeling depots,Safety,3
+S7,S3,41,3,1,Acidic pH-switching release matrices,Material,4
+S7,S3,41,3,2,Acidic pH-switching release matrices,Release,4
+S7,S3,41,3,3,Acidic pH-switching release matrices,Microbial,4
+S7,S3,41,3,4,Acidic pH-switching release matrices,Redox / metabolic,3
+S7,S3,41,3,5,Acidic pH-switching release matrices,Immune,4
+S7,S3,41,3,6,Acidic pH-switching release matrices,Vascular,3
+S7,S3,41,3,7,Acidic pH-switching release matrices,Histology,4
+S7,S3,41,3,8,Acidic pH-switching release matrices,Area / time,4
+S7,S3,41,3,9,Acidic pH-switching release matrices,Safety,4
+S7,S3,41,4,1,Thermogelling or externally actuated systems,Material,3
+S7,S3,41,4,2,Thermogelling or externally actuated systems,Release,3
+S7,S3,41,4,3,Thermogelling or externally actuated systems,Microbial,3
+S7,S3,41,4,4,Thermogelling or externally actuated systems,Redox / metabolic,1
+S7,S3,41,4,5,Thermogelling or externally actuated systems,Immune,3
+S7,S3,41,4,6,Thermogelling or externally actuated systems,Vascular,1
+S7,S3,41,4,7,Thermogelling or externally actuated systems,Histology,3
+S7,S3,41,4,8,Thermogelling or externally actuated systems,Area / time,3
+S7,S3,41,4,9,Thermogelling or externally actuated systems,Safety,3
+S7,S3,41,5,1,Macrophage/cytokine-balancing matrices,Material,5
+S7,S3,41,5,2,Macrophage/cytokine-balancing matrices,Release,6
+S7,S3,41,5,3,Macrophage/cytokine-balancing matrices,Microbial,6
+S7,S3,41,5,4,Macrophage/cytokine-balancing matrices,Redox / metabolic,5
+S7,S3,41,5,5,Macrophage/cytokine-balancing matrices,Immune,6
+S7,S3,41,5,6,Macrophage/cytokine-balancing matrices,Vascular,6
+S7,S3,41,5,7,Macrophage/cytokine-balancing matrices,Histology,6
+S7,S3,41,5,8,Macrophage/cytokine-balancing matrices,Area / time,6
+S7,S3,41,5,9,Macrophage/cytokine-balancing matrices,Safety,6
+S7,S3,41,6,1,Antimicrobial/antibiofilm depots,Material,5
+S7,S3,41,6,2,Antimicrobial/antibiofilm depots,Release,5
+S7,S3,41,6,3,Antimicrobial/antibiofilm depots,Microbial,6
+S7,S3,41,6,4,Antimicrobial/antibiofilm depots,Redox / metabolic,3
+S7,S3,41,6,5,Antimicrobial/antibiofilm depots,Immune,5
+S7,S3,41,6,6,Antimicrobial/antibiofilm depots,Vascular,2
+S7,S3,41,6,7,Antimicrobial/antibiofilm depots,Histology,5
+S7,S3,41,6,8,Antimicrobial/antibiofilm depots,Area / time,4
+S7,S3,41,6,9,Antimicrobial/antibiofilm depots,Safety,3
+S7,S3,41,7,1,Growth-factor/protein delivery depots,Material,5
+S7,S3,41,7,2,Growth-factor/protein delivery depots,Release,6
+S7,S3,41,7,3,Growth-factor/protein delivery depots,Microbial,4
+S7,S3,41,7,4,Growth-factor/protein delivery depots,Redox / metabolic,5
+S7,S3,41,7,5,Growth-factor/protein delivery depots,Immune,3
+S7,S3,41,7,6,Growth-factor/protein delivery depots,Vascular,6
+S7,S3,41,7,7,Growth-factor/protein delivery depots,Histology,6
+S7,S3,41,7,8,Growth-factor/protein delivery depots,Area / time,6
+S7,S3,41,7,9,Growth-factor/protein delivery depots,Safety,6
+S7,S3,41,8,1,Multicargo sequence-delivery formulations,Material,2
+S7,S3,41,8,2,Multicargo sequence-delivery formulations,Release,2
+S7,S3,41,8,3,Multicargo sequence-delivery formulations,Microbial,2
+S7,S3,41,8,4,Multicargo sequence-delivery formulations,Redox / metabolic,2
+S7,S3,41,8,5,Multicargo sequence-delivery formulations,Immune,2
+S7,S3,41,8,6,Multicargo sequence-delivery formulations,Vascular,2
+S7,S3,41,8,7,Multicargo sequence-delivery formulations,Histology,2
+S7,S3,41,8,8,Multicargo sequence-delivery formulations,Area / time,2
+S7,S3,41,8,9,Multicargo sequence-delivery formulations,Safety,2
+S7,S3,41,9,1,Exosome/EV release systems,Material,4
+S7,S3,41,9,2,Exosome/EV release systems,Release,4
+S7,S3,41,9,3,Exosome/EV release systems,Microbial,1
+S7,S3,41,9,4,Exosome/EV release systems,Redox / metabolic,2
+S7,S3,41,9,5,Exosome/EV release systems,Immune,4
+S7,S3,41,9,6,Exosome/EV release systems,Vascular,3
+S7,S3,41,9,7,Exosome/EV release systems,Histology,4
+S7,S3,41,9,8,Exosome/EV release systems,Area / time,4
+S7,S3,41,9,9,Exosome/EV release systems,Safety,4
+S8,S4,45,1,1,"Sensing, responsive materials and actuation platforms",Coded references,12
+S8,S4,45,2,1,Automated image segmentation and quantitative wound-image analysis,Coded references,10
+S8,S4,45,3,1,Healing prognosis and trajectory/change assessment,Coded references,10
+S8,S4,45,4,1,"Risk stratification for recurrence, amputation, or mortality",Coded references,6
+S8,S4,45,5,1,Biomaterial design and formulation optimization,Coded references,3
+S8,S4,45,6,1,Image-based classification and detection,Coded references,2
+S8,S4,45,7,1,AI-enabled wound-status sensing and classification,Coded references,2
+S9,S4,45,1,1,Automated image segmentation and quantitative wound-image analysis,Wound images,10
+S9,S4,45,1,2,Automated image segmentation and quantitative wound-image analysis,Advanced imaging,0
+S9,S4,45,1,3,Automated image segmentation and quantitative wound-image analysis,Clinical,0
+S9,S4,45,1,4,Automated image segmentation and quantitative wound-image analysis,Time series,0
+S9,S4,45,1,5,Automated image segmentation and quantitative wound-image analysis,Molecular,0
+S9,S4,45,1,6,Automated image segmentation and quantitative wound-image analysis,Material,0
+S9,S4,45,1,7,Automated image segmentation and quantitative wound-image analysis,Sensor outputs,0
+S9,S4,45,1,8,Automated image segmentation and quantitative wound-image analysis,Feedback / actuation,0
+S9,S4,45,2,1,Image-based classification and detection,Wound images,2
+S9,S4,45,2,2,Image-based classification and detection,Advanced imaging,0
+S9,S4,45,2,3,Image-based classification and detection,Clinical,0
+S9,S4,45,2,4,Image-based classification and detection,Time series,0
+S9,S4,45,2,5,Image-based classification and detection,Molecular,0
+S9,S4,45,2,6,Image-based classification and detection,Material,0
+S9,S4,45,2,7,Image-based classification and detection,Sensor outputs,0
+S9,S4,45,2,8,Image-based classification and detection,Feedback / actuation,0
+S9,S4,45,3,1,Healing prognosis and trajectory/change assessment,Wound images,2
+S9,S4,45,3,2,Healing prognosis and trajectory/change assessment,Advanced imaging,1
+S9,S4,45,3,3,Healing prognosis and trajectory/change assessment,Clinical,8
+S9,S4,45,3,4,Healing prognosis and trajectory/change assessment,Time series,7
+S9,S4,45,3,5,Healing prognosis and trajectory/change assessment,Molecular,3
+S9,S4,45,3,6,Healing prognosis and trajectory/change assessment,Material,0
+S9,S4,45,3,7,Healing prognosis and trajectory/change assessment,Sensor outputs,0
+S9,S4,45,3,8,Healing prognosis and trajectory/change assessment,Feedback / actuation,0
+S9,S4,45,4,1,"Risk stratification for recurrence, amputation, or mortality",Wound images,0
+S9,S4,45,4,2,"Risk stratification for recurrence, amputation, or mortality",Advanced imaging,0
+S9,S4,45,4,3,"Risk stratification for recurrence, amputation, or mortality",Clinical,6
+S9,S4,45,4,4,"Risk stratification for recurrence, amputation, or mortality",Time series,0
+S9,S4,45,4,5,"Risk stratification for recurrence, amputation, or mortality",Molecular,0
+S9,S4,45,4,6,"Risk stratification for recurrence, amputation, or mortality",Material,0
+S9,S4,45,4,7,"Risk stratification for recurrence, amputation, or mortality",Sensor outputs,0
+S9,S4,45,4,8,"Risk stratification for recurrence, amputation, or mortality",Feedback / actuation,0
+S9,S4,45,5,1,Biomaterial design and formulation optimization,Wound images,0
+S9,S4,45,5,2,Biomaterial design and formulation optimization,Advanced imaging,0
+S9,S4,45,5,3,Biomaterial design and formulation optimization,Clinical,0
+S9,S4,45,5,4,Biomaterial design and formulation optimization,Time series,2
+S9,S4,45,5,5,Biomaterial design and formulation optimization,Molecular,0
+S9,S4,45,5,6,Biomaterial design and formulation optimization,Material,3
+S9,S4,45,5,7,Biomaterial design and formulation optimization,Sensor outputs,0
+S9,S4,45,5,8,Biomaterial design and formulation optimization,Feedback / actuation,0
+S9,S4,45,6,1,AI-enabled wound-status sensing and classification,Wound images,1
+S9,S4,45,6,2,AI-enabled wound-status sensing and classification,Advanced imaging,0
+S9,S4,45,6,3,AI-enabled wound-status sensing and classification,Clinical,0
+S9,S4,45,6,4,AI-enabled wound-status sensing and classification,Time series,0
+S9,S4,45,6,5,AI-enabled wound-status sensing and classification,Molecular,0
+S9,S4,45,6,6,AI-enabled wound-status sensing and classification,Material,0
+S9,S4,45,6,7,AI-enabled wound-status sensing and classification,Sensor outputs,2
+S9,S4,45,6,8,AI-enabled wound-status sensing and classification,Feedback / actuation,0
+S9,S4,45,7,1,"Sensing, responsive materials and actuation platforms",Wound images,0
+S9,S4,45,7,2,"Sensing, responsive materials and actuation platforms",Advanced imaging,0
+S9,S4,45,7,3,"Sensing, responsive materials and actuation platforms",Clinical,0
+S9,S4,45,7,4,"Sensing, responsive materials and actuation platforms",Time series,0
+S9,S4,45,7,5,"Sensing, responsive materials and actuation platforms",Molecular,1
+S9,S4,45,7,6,"Sensing, responsive materials and actuation platforms",Material,0
+S9,S4,45,7,7,"Sensing, responsive materials and actuation platforms",Sensor outputs,12
+S9,S4,45,7,8,"Sensing, responsive materials and actuation platforms",Feedback / actuation,12
+S10,S5,34,1,1,Weak chronic / diabetic / infected wound relevance,Coded references,16
+S10,S5,34,2,1,Limited human or clinical validation,Coded references,14
+S10,S5,34,3,1,Limited biological complexity or incomplete wound biology,Coded references,13
+S10,S5,34,4,1,"Manufacturing, standardization, regulatory, or scale-up barriers",Coded references,13
+S10,S5,34,5,1,"Data, model, annotation, or generalizability limitations",Coded references,13
+S10,S5,34,6,1,"Safety, toxicity, delivery, stability, or dose concerns",Coded references,11
+S10,S5,34,7,1,"Device, sensor, actuation, or deployment constraints",Coded references,7
+S10,S5,34,8,1,Mechanistic uncertainty or active-agent complexity,Coded references,6
+S11,S5,34,1,1,Overstating chronic wound or DFU specificity,Coded references,26
+S11,S5,34,2,1,Misclassifying AI-ready systems as AI-integrated platforms,Coded references,23
+S11,S5,34,3,1,Overstating clinical validation or therapeutic efficacy,Coded references,22
+S11,S5,34,4,1,"Treating assay, endpoint, or measurement tools as full discovery platforms",Coded references,17
+S11,S5,34,5,1,Overstating predictive or decision-support capability,Coded references,7
+S11,S5,34,6,1,Equating simplified endpoints with true wound repair,Coded references,5
+S11,S5,34,7,1,Overstating smart dressing or sensing as definitive diagnosis or therapy,Coded references,4

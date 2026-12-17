@@ -1,0 +1,757 @@
+{
+  "S1": {
+    "figure": "S1",
+    "title": "Readout domains across advanced skin and wound models",
+    "table": "S1",
+    "n": 28,
+    "kind": "heatmap",
+    "groups": [
+      "2D early screening models",
+      "3D epidermal models",
+      "3D wound models",
+      "Bioprinted models"
+    ],
+    "domains": [
+      "Time",
+      "Imaging",
+      "Barrier",
+      "Molecular",
+      "Histology",
+      "Material",
+      "Vascular"
+    ],
+    "values": [
+      [
+        4,
+        5,
+        0,
+        4,
+        3,
+        0,
+        1
+      ],
+      [
+        0,
+        5,
+        3,
+        1,
+        5,
+        0,
+        0
+      ],
+      [
+        8,
+        8,
+        1,
+        5,
+        7,
+        2,
+        2
+      ],
+      [
+        10,
+        10,
+        1,
+        5,
+        10,
+        9,
+        7
+      ]
+    ]
+  },
+  "S2": {
+    "figure": "S2",
+    "title": "Temporal depth of wound-model measurements",
+    "table": "S1",
+    "n": 28,
+    "kind": "stacked",
+    "groups": [
+      "2D early screening models",
+      "3D epidermal models",
+      "3D wound models",
+      "Bioprinted models"
+    ],
+    "domains": [
+      "Endpoint-dominant",
+      "Two-point pre/post",
+      "3+ sampling times",
+      "Non-destructive same-sample serial tracking"
+    ],
+    "values": [
+      [
+        0,
+        1,
+        3,
+        1
+      ],
+      [
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        4
+      ],
+      [
+        0,
+        0,
+        10,
+        0
+      ]
+    ]
+  },
+  "S3": {
+    "figure": "S3",
+    "title": "Programmable wound-state modules",
+    "table": "S2",
+    "n": 20,
+    "kind": "heatmap",
+    "groups": [
+      "Controlled microfluidic perturbation",
+      "Barrier/permeation exposure",
+      "Disease/immune programming",
+      "Wound-state sensing",
+      "Closed-loop therapy"
+    ],
+    "domains": [
+      "Flow",
+      "Oxygen / vessels",
+      "Barrier",
+      "Inflammation",
+      "Microbial state",
+      "Biochemical sensing",
+      "Active therapy"
+    ],
+    "values": [
+      [
+        3,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        3,
+        5,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        1,
+        2,
+        2
+      ]
+    ]
+  },
+  "S4": {
+    "figure": "S4",
+    "title": "Quantitative readouts by platform class",
+    "table": "S2",
+    "n": 20,
+    "kind": "heatmap",
+    "groups": [
+      "Controlled microfluidic perturbation",
+      "Barrier/permeation exposure",
+      "Disease/immune programming",
+      "Wound-state sensing",
+      "Closed-loop therapy"
+    ],
+    "domains": [
+      "Imaging / morphology",
+      "Barrier",
+      "Molecular / immune",
+      "Biochemical sensing",
+      "Microbial readout",
+      "Vascular",
+      "Drug response"
+    ],
+    "values": [
+      [
+        3,
+        0,
+        1,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        2,
+        4,
+        2,
+        2,
+        0,
+        0,
+        5
+      ],
+      [
+        2,
+        2,
+        5,
+        0,
+        1,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        1,
+        3,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        2
+      ]
+    ]
+  },
+  "S5": {
+    "figure": "S5",
+    "title": "Selected translational limitations",
+    "table": "S2",
+    "n": 20,
+    "kind": "bar",
+    "groups": [
+      "Limited clinical or large-animal validation",
+      "No chronic or diabetic wound context",
+      "No direct wound injury or closure",
+      "No wound-repair therapeutic testing",
+      "No infection or biofilm module",
+      "Limited immune-cell complexity",
+      "Limited repair-quality endpoints",
+      "Limited full-thickness cutaneous fidelity",
+      "Scale-up or device translation barrier",
+      "Single-analyte or narrow sensor panel"
+    ],
+    "domains": [
+      "Coded references"
+    ],
+    "values": [
+      [
+        20
+      ],
+      [
+        16
+      ],
+      [
+        15
+      ],
+      [
+        14
+      ],
+      [
+        13
+      ],
+      [
+        13
+      ],
+      [
+        13
+      ],
+      [
+        7
+      ],
+      [
+        5
+      ],
+      [
+        1
+      ]
+    ]
+  },
+  "S6": {
+    "figure": "S6",
+    "title": "Outputs of responsive and staged-release materials",
+    "table": "S3",
+    "n": 37,
+    "kind": "heatmap",
+    "groups": [
+      "pH-responsive",
+      "ROS/redox-responsive",
+      "Glucose-responsive",
+      "Enzyme-responsive",
+      "Thermo/NIR or externally actuated",
+      "Immune-programming",
+      "Sustained or staged delivery"
+    ],
+    "domains": [
+      "Release",
+      "Microbial",
+      "Immune",
+      "Vascular",
+      "Matrix",
+      "Epithelial",
+      "Closure",
+      "Safety"
+    ],
+    "values": [
+      [
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        5,
+        5
+      ],
+      [
+        7,
+        6,
+        7,
+        6,
+        7,
+        5,
+        7,
+        6
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        3,
+        3,
+        2,
+        1,
+        3,
+        3,
+        2,
+        3
+      ],
+      [
+        7,
+        6,
+        7,
+        3,
+        6,
+        5,
+        7,
+        7
+      ],
+      [
+        11,
+        9,
+        11,
+        10,
+        10,
+        8,
+        11,
+        11
+      ],
+      [
+        15,
+        10,
+        11,
+        12,
+        15,
+        11,
+        15,
+        14
+      ]
+    ]
+  },
+  "S7": {
+    "figure": "S7",
+    "title": "Smart biomaterial descriptors and outcomes",
+    "table": "S3",
+    "n": 41,
+    "kind": "heatmap",
+    "groups": [
+      "Mixed-stimulus adaptive hydrogels",
+      "Enzyme-activated infection/remodeling depots",
+      "Acidic pH-switching release matrices",
+      "Thermogelling or externally actuated systems",
+      "Macrophage/cytokine-balancing matrices",
+      "Antimicrobial/antibiofilm depots",
+      "Growth-factor/protein delivery depots",
+      "Multicargo sequence-delivery formulations",
+      "Exosome/EV release systems"
+    ],
+    "domains": [
+      "Material",
+      "Release",
+      "Microbial",
+      "Redox / metabolic",
+      "Immune",
+      "Vascular",
+      "Histology",
+      "Area / time",
+      "Safety"
+    ],
+    "values": [
+      [
+        7,
+        7,
+        6,
+        7,
+        7,
+        6,
+        7,
+        7,
+        6
+      ],
+      [
+        3,
+        3,
+        3,
+        3,
+        2,
+        1,
+        3,
+        3,
+        3
+      ],
+      [
+        4,
+        4,
+        4,
+        3,
+        4,
+        3,
+        4,
+        4,
+        4
+      ],
+      [
+        3,
+        3,
+        3,
+        1,
+        3,
+        1,
+        3,
+        3,
+        3
+      ],
+      [
+        5,
+        6,
+        6,
+        5,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      [
+        5,
+        5,
+        6,
+        3,
+        5,
+        2,
+        5,
+        4,
+        3
+      ],
+      [
+        5,
+        6,
+        4,
+        5,
+        3,
+        6,
+        6,
+        6,
+        6
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        4,
+        4,
+        1,
+        2,
+        4,
+        3,
+        4,
+        4,
+        4
+      ]
+    ]
+  },
+  "S8": {
+    "figure": "S8",
+    "title": "Dominant tasks and platform categories",
+    "table": "S4",
+    "n": 45,
+    "kind": "bar",
+    "groups": [
+      "Sensing, responsive materials and actuation platforms",
+      "Automated image segmentation and quantitative wound-image analysis",
+      "Healing prognosis and trajectory/change assessment",
+      "Risk stratification for recurrence, amputation, or mortality",
+      "Biomaterial design and formulation optimization",
+      "Image-based classification and detection",
+      "AI-enabled wound-status sensing and classification"
+    ],
+    "domains": [
+      "Coded references"
+    ],
+    "values": [
+      [
+        12
+      ],
+      [
+        10
+      ],
+      [
+        10
+      ],
+      [
+        6
+      ],
+      [
+        3
+      ],
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  "S9": {
+    "figure": "S9",
+    "title": "Data modalities by task or platform category",
+    "table": "S4",
+    "n": 45,
+    "kind": "heatmap",
+    "groups": [
+      "Automated image segmentation and quantitative wound-image analysis",
+      "Image-based classification and detection",
+      "Healing prognosis and trajectory/change assessment",
+      "Risk stratification for recurrence, amputation, or mortality",
+      "Biomaterial design and formulation optimization",
+      "AI-enabled wound-status sensing and classification",
+      "Sensing, responsive materials and actuation platforms"
+    ],
+    "domains": [
+      "Wound images",
+      "Advanced imaging",
+      "Clinical",
+      "Time series",
+      "Molecular",
+      "Material",
+      "Sensor outputs",
+      "Feedback / actuation"
+    ],
+    "values": [
+      [
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        1,
+        8,
+        7,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        12,
+        12
+      ]
+    ]
+  },
+  "S10": {
+    "figure": "S10",
+    "title": "Coded translational bottlenecks",
+    "table": "S5",
+    "n": 34,
+    "kind": "bar",
+    "groups": [
+      "Weak chronic / diabetic / infected wound relevance",
+      "Limited human or clinical validation",
+      "Limited biological complexity or incomplete wound biology",
+      "Manufacturing, standardization, regulatory, or scale-up barriers",
+      "Data, model, annotation, or generalizability limitations",
+      "Safety, toxicity, delivery, stability, or dose concerns",
+      "Device, sensor, actuation, or deployment constraints",
+      "Mechanistic uncertainty or active-agent complexity"
+    ],
+    "domains": [
+      "Coded references"
+    ],
+    "values": [
+      [
+        16
+      ],
+      [
+        14
+      ],
+      [
+        13
+      ],
+      [
+        13
+      ],
+      [
+        13
+      ],
+      [
+        11
+      ],
+      [
+        7
+      ],
+      [
+        6
+      ]
+    ]
+  },
+  "S11": {
+    "figure": "S11",
+    "title": "Coded risks of overinterpretation",
+    "table": "S5",
+    "n": 34,
+    "kind": "bar",
+    "groups": [
+      "Overstating chronic wound or DFU specificity",
+      "Misclassifying AI-ready systems as AI-integrated platforms",
+      "Overstating clinical validation or therapeutic efficacy",
+      "Treating assay, endpoint, or measurement tools as full discovery platforms",
+      "Overstating predictive or decision-support capability",
+      "Equating simplified endpoints with true wound repair",
+      "Overstating smart dressing or sensing as definitive diagnosis or therapy"
+    ],
+    "domains": [
+      "Coded references"
+    ],
+    "values": [
+      [
+        26
+      ],
+      [
+        23
+      ],
+      [
+        22
+      ],
+      [
+        17
+      ],
+      [
+        7
+      ],
+      [
+        5
+      ],
+      [
+        4
+      ]
+    ]
+  }
+}
