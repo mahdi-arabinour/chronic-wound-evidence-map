@@ -1,7 +1,6 @@
-
 {
-  "title": "AI-Integrated Skin-on-Chip and Smart Biomaterials for Chronic Wound Drug Discovery: Evidence-Mapping Data and Reproducibility Code",
-  "version": "1.0.0",
+  "title": "Chronic wound evidence map and reproducibility data",
+  "version": "2.0.0",
   "upload_type": "dataset",
   "access_right": "open",
   "license": "cc-by-4.0",
@@ -28,7 +27,7 @@
       "affiliation": "Old Dominion University"
     }
   ],
-  "description": "Research data and reproducibility package accompanying the review Emerging AI-Integrated Skin-on-Chip and Smart Biomaterial Platforms for Chronic Wound Drug Discovery. Includes a curated reference registry, study-level coding datasets, evidence matrices, source-data workbook, Python scripts, eleven supplementary figure outputs, validation reports, and documentation. This resource supports descriptive evidence mapping and reproducibility, not independent experimental or clinical validation.",
+  "description": "Study-level coding, source assessments, figure data and reconstruction scripts for Emerging AI-Integrated Approaches in Skin-on-Chip and Smart Biomaterial Platforms for Chronic Wound Drug Discovery.",
   "keywords": [
     "Chronic wounds",
     "Skin-on-chip",

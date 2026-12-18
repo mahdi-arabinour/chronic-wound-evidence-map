@@ -1,0 +1,15 @@
+PASS: 1485 coding rows, 168 study IDs, 352 figure memberships, 339 aggregate counts.
+PASS: S8/S9 task and molecular checks, S10/S11 510-pair audit, figure/table/registry joins.
+S1: 28 aggregate cells, cohort n=28
+S2: 16 aggregate cells, cohort n=28
+S3: 35 aggregate cells, cohort n=20
+S4: 35 aggregate cells, cohort n=20
+S5: 10 aggregate cells, cohort n=20
+S6: 56 aggregate cells, cohort n=37
+S7: 81 aggregate cells, cohort n=41
+S8: 7 aggregate cells, cohort n=45
+S9: 56 aggregate cells, cohort n=45
+S10: 8 aggregate cells, cohort n=34
+S11: 7 aggregate cells, cohort n=34
+PASS: 11 figures rebuilt from 339 study-level-derived aggregate values. Prior historical decisions and the R257, S9 and S10 updates are documented.
+Verified 11 PNG and 11 SVG files in outputs/
